@@ -1,0 +1,54 @@
+{
+  "term": "Spring",
+  "year": "2005",
+  "level": [
+    "Undergraduate"
+  ],
+  "topics": [
+    [
+      "Humanities",
+      "Literature",
+      "Drama"
+    ],
+    [
+      "Fine Arts",
+      "Performance Arts",
+      "Theater"
+    ],
+    [
+      "Humanities",
+      "Literature",
+      "Creative Writing"
+    ]
+  ],
+  "legacy_uid": "8a5d9d36-a054-f94b-3f58-021c4cd5b635",
+  "instructors": {
+    "content": [
+      "d98c793d-d63e-a4a4-5e70-26d4c1103fe8"
+    ],
+    "website": "ocw-www"
+  },
+  "course_image": {
+    "content": "ebdebbef-545b-4e8f-fcc7-b2a59441697c",
+    "website": "21m-604-playwriting-i-spring-2005"
+  },
+  "course_title": "Playwriting I",
+  "course_description": "This class introduces the craft of writing for the theater. Through weekly assignments, in class writing exercises, and work on a sustained piece, students explore scene structure, action, events, voice, and dialogue. We examine produced playscripts and discuss student work. This class's emphasis is on process, risk-taking, and finding one's own voice and vision.\n",
+  "department_numbers": [
+    "21M"
+  ],
+  "extra_course_numbers": "",
+  "primary_course_number": "21M.604",
+  "course_image_thumbnail": {
+    "content": "c0cd07ac-a17f-9129-f653-6387faf24d1a",
+    "website": "21m-604-playwriting-i-spring-2005"
+  },
+  "learning_resource_types": [
+    "Projects with Examples",
+    "Written Assignments"
+  ],
+  "site_uid": "cc633ebe-1d16-4f7c-8305-9b42e47ecf04",
+  "site_short_id": "21m.604-spring-2005",
+  "site_url_path": "courses/21m-604-playwriting-i-spring-2005",
+  "title": "Course Metadata"
+}
